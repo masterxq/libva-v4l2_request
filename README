@@ -31,7 +31,7 @@ panthor_drv_video.so, so libva loads it on Mali GPUs without
 LIBVA_DRIVER_NAME. debian/build.sh builds the package of the committed HEAD
 in a debian:forky container; GitHub Actions (.github/workflows/deb.yml)
 builds it for arm64 on every push to lisbon and publishes it to the APT
-registry of moblix on Codeberg (https://codeberg.org/moblix/-/packages,
+registry of tuxling on Codeberg (https://codeberg.org/tuxling/-/packages,
 suite testing, component main); how to add that source to apt is described
 in https://github.com/masterxq/pocket-debs.
 
